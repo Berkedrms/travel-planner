@@ -27,3 +27,5 @@ Hedef, süre, bütçe ve ilgi alanlarına göre Gemini ile gezi planı hazırlay
 
 ---
 Built by [Berke Durmuş](https://github.com/Berkedrms) · React, TypeScript, Vite, Tailwind CSS
+
+Released under the [MIT License](LICENSE).
