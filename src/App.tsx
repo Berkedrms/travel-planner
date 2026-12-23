@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { MapPin, Clock, DollarSign, Heart, Plane, Loader, Sparkles } from 'lucide-react';
 
 interface TravelForm {
@@ -79,7 +79,7 @@ function App() {
         Planı net başlıklar altında ve okumaya uygun şekilde düzenle.
       `;
 
-      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=${apiKey}`, {
+      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=${apiKey}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
